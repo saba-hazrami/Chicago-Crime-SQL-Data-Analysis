@@ -30,8 +30,8 @@ All datasets are sourced from the City of Chicago Data Portal:
 - **Highest crime community area:** Austin recorded the highest number of crimes.
 - **Lowest per capita income areas (< $11,000):** West Garfield Park (26), South Lawndale (30), Fuller Park (37), and Riverdale (54).
 - **Highest hardship index:** Riverdale also had the highest hardship index, highlighting the overlap between low per capita income and broader socioeconomic                                     hardship.
-- **Crimes involving minors:** Matching incidents in the crime description include case numbers `HL266884` and `HK238408` *(verify total count in your notebook if                                 additional rows appeared)*.
-- **Kidnapping involving a child:** 1 incident recorded (`HN144152` — `CHILD ABDUCTION/STRANGER`).
+- **Crimes involving minors:** Matching incidents in the crime description include case numbers `HL266884` and `HK238408.
+- **Kidnapping involving a child:** 1 incident recorded.
 
 ## How to Run Locally
 1. Download or clone this repository.
