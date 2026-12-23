@@ -21,9 +21,9 @@ All datasets are sourced from the City of Chicago Data Portal:
 3. **Chicago Crime Data (2001 to present, minus the most recent seven days)** — Table: `CHICAGO_CRIME_DATA`  
    https://data.cityofchicago.org/Public-Safety/Crimes-2001-to-present/ijzp-q8t2
 
-## Files in This Repository
-- `Chicago_SQL_Data_Analysis.ipynb` — Main notebook containing environment setup, database creation, data ingestion, and exploratory SQL queries.
-- `ChicagoCensusData.csv`, `ChicagoPublicSchools.csv`, `ChicagoCrimeData.csv` — Source CSV files used to populate `FinalDB.db`.
+   ## Files in This Repository
+- [Chicago_SQL_Data_Analysis.ipynb](./Chicago_SQL_Data_Analysis.ipynb) — Main notebook containing environment setup, database creation, data ingestion, and exploratory SQL queries.
+- [ChicagoCensusData.csv](./ChicagoCensusData.csv), [ChicagoPublicSchools.csv](./ChicagoPublicSchools.csv), [ChicagoCrimeData.csv](./ChicagoCrimeData.csv) — Source CSV files used to populate `FinalDB.db`.
 
 ## Key Insights
 - **Total crimes recorded:** 533 incidents in the analyzed dataset subset.
